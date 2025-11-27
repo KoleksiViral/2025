@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Tonton Video</title>
+</head>
+<body style="text-align:center;font-family:sans-serif;padding:40px;">
+
+  <h2>▶️ Tonton Video</h2>
+
+  <button onclick="go()" style="font-size:20px;padding:15px 30px;">
+    PUTAR VIDEO
+  </button>
+
+  <script>
+    let klik = localStorage.getItem("klik") || 0;
+
+    function go(){
+      klik++;
+      localStorage.setItem("klik", klik);
+
+      if(klik == 1){
+        window.location.href = "https://s.shopee.co.id/50RZWChV3c";
+      }else{
+        window.location.href = "https://youtube.com/shorts/E5t4LesKcCA";
+      }
+    }
+  </script>
+
+</body>
+</html>
